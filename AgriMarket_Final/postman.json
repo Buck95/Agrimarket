@@ -1,0 +1,56 @@
+{
+  "info": {
+    "name": "AgriMarket API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Cat\u00e1logo",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/api/products"
+      }
+    },
+    {
+      "name": "Publicar",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8000/api/products",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Aguacate\", \"category\": \"Frutas\", \"producer\": \"Finca Demo\", \"price\": 6000, \"stock\": 20}"
+        }
+      }
+    },
+    {
+      "name": "Solicitar tomate",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8000/api/requests",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"product_id\": 1, \"quantity\": 2}"
+        }
+      }
+    },
+    {
+      "name": "Solicitudes",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/api/requests"
+      }
+    }
+  ]
+}
